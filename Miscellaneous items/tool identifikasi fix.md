@@ -1,14 +1,14 @@
 Prototype BPMN keseluruhan User Story:
 
-![](C:\Users\M S I PC\Documents\Tugas ALE\pbl-level-1--ARGONAUTS\Miscellaneous items\Picture1.png)
+![](Miscellaneous items/Picture1.png)
 
 User Story 1:
 
-![](C:\Users\M S I PC\Documents\Tugas ALE\pbl-level-1--ARGONAUTS\Miscellaneous items\Picture2.png)
+![](Miscellaneous items/Picture2.png)
 
-User Story 2:![](C:\Users\M S I PC\Documents\Tugas ALE\pbl-level-1--ARGONAUTS\Miscellaneous items\Picture3.png)
+User Story 2:![](Miscellaneous items/Picture3.png)
 
-User Story 3:![](C:\Users\M S I PC\Documents\Tugas ALE\pbl-level-1--ARGONAUTS\Miscellaneous items\Picture4.png)
+User Story 3:![](Miscellaneous items/Picture4.png)
 
 ## IDENTIFIKASI IPO
 
