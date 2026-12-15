@@ -1,14 +1,14 @@
 Prototype BPMN keseluruhan User Story:
 
-![](Miscellaneous items/Picture1.png)
+![](![Miscellaneous items/Picture1.png](Picture1.png))
 
 User Story 1:
 
-![](Miscellaneous items/Picture2.png)
+![](![Miscellaneous items/Picture2.png](Picture2.png))
 
-User Story 2:![](Miscellaneous items/Picture3.png)
+User Story 2:![](![Miscellaneous items/Picture3.png](Picture3.png))
 
-User Story 3:![](Miscellaneous items/Picture4.png)
+User Story 3:![](![Miscellaneous items/Picture4.png](Picture4.png))
 
 ## IDENTIFIKASI IPO
 
